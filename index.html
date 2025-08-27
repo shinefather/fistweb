@@ -1,0 +1,52 @@
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>입력 폼 예제</title>
+    <style>
+      body {
+        background: #f7f7f7;
+        font-family: 'Noto Sans KR', Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      input[type="text"] {
+        width: 220px;
+        padding: 10px;
+        margin: 10px 8px 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 16px;
+        transition: border-color 0.2s;
+      }
+      input[type="text"]:focus {
+        border-color: #4a90e2;
+        outline: none;
+      }
+      button {
+        padding: 10px 24px;
+        background: #4a90e2;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background 0.2s;
+      }
+      button:hover {
+        background: #357ab8;
+      }
+      body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+      }
+    </style>
+  </head>
+  <body>
+    <input type="text" id="input1" placeholder="첫 번째 입력" />
+    <input type="text" id="input2" placeholder="두 번째 입력" />
+    <button onclick="alert('버튼이 클릭되었습니다!')">확인</button>
+  </body>
+</html>
